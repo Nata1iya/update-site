@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UpDate — Courses Platform</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style/all.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header container" role="banner">
+        <div class="header_box">
+            <a href="index.html" class="logo" aria-label="UpDate — Go to home page">
+                <img src="img/logo.svg" alt="UpDate company logo">
+                UpDate
+            </a>
+
+            <nav class="nav" aria-label="Main navigation">
+                <ul class="nav_list">
+                    <li>
+                        <a href="#" class="nav_link" aria-haspopup="true" aria-expanded="false" aria-label="Open courses menu">
+                            Courses <span class="arrow" aria-hidden="true">&#8964;</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav_link" aria-label="View all teachers">Teachers</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav_link" aria-label="Read the UpDate blog">Blog</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="actions" role="group" aria-label="Account and language actions">
+            <a href="#" class="action_link" aria-haspopup="true" aria-expanded="false" aria-label="Select language, current language is English">
+                En <span class="arrow" aria-hidden="true">&#8964;</span>
+            </a>
+            <a href="#" class="action_link" aria-label="Sign in to your account">Sign In</a>
+            <a href="#" class="btn_trial" role="button" aria-label="Start your free trial">Trial free</a>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section class="offer container" aria-labelledby="offer-title">
+            <div class="offer_holder">
+                <h1 id="offer-title" class="offer_title">Explore thousands of hands-on creative classes.</h1>
+                <p class="offer_description">
+                    Start learning for <a href="#" class="offer_link" aria-label="Start learning for free">free</a>
+                </p>
+                <button type="button" class="button" aria-label="Choose a course">Choose a course</button>
+
+                <div class="timer" aria-label="Limited time 50 percent discount">
+                    <p class="offer_sale" aria-label="50 percent off">50%</p>
+                    <time class="offer_time" datetime="P24DT17H44M16S" aria-label="Offer ends in 24 days, 17 hours, 44 minutes, and 16 seconds">
+                        24 Days 17:44:16
+                    </time>
+                </div>
+            </div>
+
+            <ul class="offer_list" aria-label="Popular creative professions">
+                <li class="offer_marketer offer_item">Marketer</li>
+                <li class="offer_illustrator offer_item">Illustrator</li>
+                <li class="offer_animator offer_item">Animator</li>
+                <li class="offer_programmer offer_item">Programmer</li>
+                <li class="offer_designer offer_item">Designer</li>
+                <li class="offer_photographer offer_item">Photographer</li>
+            </ul>
+        </section>
+
+        <!-- Секция 2: What you will learn -->
+        <section class="stats" aria-labelledby="stats-title">
+            <div class="container stats_container">
+                <div class="stats_text">
+                    <h2 id="stats-title" class="stats_title">What you will learn</h2>
+                    <p class="stats_description">
+                        Up-to-date knowledge from recognized market experts for beginners and practitioners.
+                    </p>
+                    <p class="stats_description">
+                        On the platform, you can gain knowledge on current topics and in-demand skills. All courses are aimed at practice: we monitor the relevance of the material and help with employment and internship.
+                    </p>
+                </div>
+
+                <ul class="stats_list" aria-label="Platform key numbers">
+                    <li class="stats_item">
+                        <strong class="stats_number">56</strong>
+                        <span class="stats_label">Courses</span>
+                    </li>
+                    <li class="stats_item">
+                        <strong class="stats_number">108</strong>
+                        <span class="stats_label">Curators</span>
+                    </li>
+                    <li class="stats_item">
+                        <strong class="stats_number">3 723</strong>
+                        <span class="stats_label">Graduates</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="categories" aria-labelledby="categories-title">
+            <div class="container">
+                <h2 id="categories-title" class="categories_title">Discover Lifelong Learning</h2>
+
+                <div class="categories_bar">
+                    <nav class="categories_nav" aria-label="Course categories">
+                        <ul class="categories_tabs" role="tablist" aria-label="Filter courses by category">
+                            <li role="presentation">
+                                <a href="#" class="categories_tab categories_tab_active" role="tab" aria-selected="true" aria-current="page" aria-label="Show Popular courses">
+                                    Popular
+                                </a>
+                            </li>
+                            <li role="presentation">
+                                <a href="#" class="categories_tab" role="tab" aria-selected="false" aria-label="Show Animation courses">
+                                    Animation
+                                </a>
+                            </li>
+                            <li role="presentation">
+                                <a href="#" class="categories_tab" role="tab" aria-selected="false" aria-label="Show Design courses">
+                                    Design
+                                </a>
+                            </li>
+                            <li role="presentation">
+                                <a href="#" class="categories_tab" role="tab" aria-selected="false" aria-label="Show Illustration courses">
+                                    Illustration
+                                </a>
+                            </li>
+                            <li role="presentation">
+                                <a href="#" class="categories_tab" role="tab" aria-selected="false" aria-label="Show Programming courses">
+                                    Programming
+                                </a>
+                            </li>
+                            <li role="presentation">
+                                <a href="#" class="categories_tab" role="tab" aria-selected="false" aria-label="Show Photo and Film courses">
+                                    Photo &amp; Film
+                                </a>
+                            </li>
+                            <li role="presentation">
+                                <a href="#" class="categories_tab" role="tab" aria-selected="false" aria-label="Show Marketing courses">
+                                    Marketing
+                                </a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <a href="#" class="categories_more" aria-label="See more courses">
+                        See more <span aria-hidden="true">&rarr;</span>
+                    </a>
+                </div>
+
+                <div class="category-cards" role="tabpanel" aria-label="Popular courses list">
+                    <article class="card" tabindex="0" aria-labelledby="card-sales">
+                        <img src="img/sales-marketing.jpg" alt="Sales Marketing course cover" class="card_img">
+                        <h3 id="card-sales" class="card_title">Sales Marketing</h3>
+                        <p class="card_duration">6 months</p>
+                    </article>
+                    <article class="card" tabindex="0" aria-labelledby="card-data">
+                        <img src="img/data-analytics.jpg" alt="Data analytics course cover" class="card_img">
+                        <h3 id="card-data" class="card_title">Data analytics</h3>
+                        <p class="card_duration">9 months</p>
+                    </article>
+                    <article class="card" tabindex="0" aria-labelledby="card-design">
+                        <img src="img/design-art.jpg" alt="Design art course cover" class="card_img">
+                        <h3 id="card-design" class="card_title">Design art</h3>
+                        <p class="card_duration">4 months</p>
+                    </article>
+                    <article class="card" tabindex="0" aria-labelledby="card-animation">
+                        <img src="img/animation.jpg" alt="Animation course cover" class="card_img">
+                        <h3 id="card-animation" class="card_title">Animation</h3>
+                        <p class="card_duration">6 months</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" aria-labelledby="contact-title">
+            <div class="container contact-container">
+                <div class="contact-text">
+                    <h2 id="contact-title" class="contact-title">Can't find a suitable program?</h2>
+                    <p id="contact-description" class="contact-description">We will help you with the choice!</p>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form action="#" method="POST" class="contact-form" aria-labelledby="contact-title" aria-describedby="contact-description">
+                        <div class="form-group">
+                            <label for="userName" class="visually-hidden">Name</label>
+                            <input
+                                type="text"
+                                id="userName"
+                                name="userName"
+                                class="form-input"
+                                placeholder="Name"
+                                autocomplete="name"
+                                required
+                                aria-required="true"
+                                aria-label="Your name"
+                            >
+                        </div>
+                        <div class="form-group">
+                            <label for="userEmail" class="visually-hidden">Email</label>
+                            <input
+                                type="email"
+                                id="userEmail"
+                                name="userEmail"
+                                class="form-input"
+                                placeholder="Email"
+                                autocomplete="email"
+                                required
+                                aria-required="true"
+                                aria-label="Your email address"
+                            >
+                        </div>
+                        <button type="submit" class="btn-submit" aria-label="Submit request for program recommendation">
+                            Help me
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer_top">
+                <div class="sitemap_brand">
+                    <a href="index.html" class="logo logo_footer" aria-label="UpDate — Back to home page">
+                        <img src="img/logo.svg" alt="UpDate company logo">
+                        UpDate
+                    </a>
+                    <a href="mailto:support@update.com" class="footer_contact" aria-label="Send email to support at update dot com">
+                        support@update.com
+                    </a>
+                    <a href="tel:+12136771024" class="footer_contact" aria-label="Call support at +1 213 677 10 24">
+                        +1 (213) 677 10 24
+                    </a>
+                </div>
+
+                <nav class="sitemap" aria-labelledby="footer-courses">
+                    <h2 id="footer-courses" class="sitemap_title">Courses</h2>
+                    <ul class="sitemap_list">
+                        <li><a href="#" class="footer_link" aria-label="Animation courses">Animation</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Design courses">Design</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Illustration courses">Illustration</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Programming courses">Programming</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Photo and Film courses">Photo &amp; Film</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Marketing courses">Marketing</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="sitemap" aria-labelledby="footer-teachers">
+                    <h2 id="footer-teachers" class="sitemap_title">Teachers</h2>
+                    <ul class="sitemap_list">
+                        <li><a href="#" class="footer_link" aria-label="View all teachers">All Teachers</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Apply to become a teacher">Become a Teacher</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="sitemap" aria-labelledby="footer-info">
+                    <h2 id="footer-info" class="sitemap_title">Information</h2>
+                    <ul class="sitemap_list">
+                        <li><a href="#" class="footer_link" aria-label="Read blog articles">Blog</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Learn more about us">About us</a></li>
+                        <li><a href="#" class="footer_link" aria-label="Frequently asked questions">FAQ</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="sitemap" aria-labelledby="footer-lang">
+                    <h2 id="footer-lang" class="sitemap_title">En</h2>
+                    <ul class="sitemap_list">
+                        <li><a href="#" class="footer_link" lang="en" aria-label="Switch language to English">English</a></li>
+                        <li><a href="#" class="footer_link" lang="fr" aria-label="Switch language to French">French</a></li>
+                        <li><a href="#" class="footer_link" lang="ru" aria-label="Switch language to Russian">Russian</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="copyright_box">
+                <a href="#" class="copyright_link" aria-label="Read privacy policy">Policy privacy</a>
+                <p class="copyright_text">Copyright 2022. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
